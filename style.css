@@ -1,0 +1,128 @@
+/* Estilos gerais para o corpo da página */
+body {
+    font-family: Arial, sans-serif; /* Fonte legível */
+    background-color: #f4f4f4; /* Cor de fundo suave */
+    display: flex; /* Para centralizar o formulário */
+    justify-content: center; /* Centraliza horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    min-height: 100vh; /* Ocupa a altura total da viewport */
+    margin: 0; /* Remove margens padrão do body */
+    padding: 20px; /* Espaçamento interno */
+    box-sizing: border-box; /* Garante que padding e border estejam incluídos no tamanho total */
+}
+
+/* Estilo para o formulário */
+form {
+    background-color: #ffffff; /* Fundo branco para o formulário */
+    padding: 30px; /* Espaçamento interno */
+    border-radius: 8px; /* Cantos arredondados */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Sombra suave */
+    width: 100%; /* Largura total */
+    max-width: 500px; /* Largura máxima para formulários maiores */
+    display: flex; /* Para organizar labels e inputs em coluna */
+    flex-direction: column; /* Organiza em coluna */
+    gap: 15px; /* Espaço entre os elementos do formulário */
+}
+
+/* Estilo para o título do formulário */
+form h2 {
+    text-align: center; /* Centraliza o título */
+    color: #333; /* Cor do texto */
+    margin-bottom: 25px; /* Espaçamento abaixo do título */
+    font-size: 1.8em; /* Tamanho da fonte */
+}
+
+/* Estilo para as labels */
+label {
+    font-weight: bold; /* Texto em negrito */
+    color: #555; /* Cor do texto */
+    margin-bottom: 5px; /* Pequeno espaço abaixo da label */
+}
+
+/* Estilo para todos os campos de input de texto, email e textarea */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: calc(100% - 20px); /* Largura total menos padding */
+    padding: 12px 10px; /* Espaçamento interno */
+    border: 1px solid #ccc; /* Borda padrão */
+    border-radius: 5px; /* Cantos arredondados */
+    font-size: 1em; /* Tamanho da fonte */
+    transition: border-color 0.3s ease; /* Transição suave na borda */
+}
+
+/* Efeito ao focar nos campos (clicar ou tabular) */
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus {
+    border-color: #007bff; /* Mudar cor da borda ao focar */
+    outline: none; /* Remove a borda de foco padrão do navegador */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.3); /* Sombra suave ao focar */
+}
+
+/* Estilo específico para o textarea */
+textarea {
+    resize: vertical; /* Permite redimensionar apenas verticalmente */
+    min-height: 100px; /* Altura mínima para a área de mensagem */
+}
+
+/* Estilo para a div que contém os botões */
+.botoes {
+    display: flex; /* Permite que os botões fiquem lado a lado */
+    justify-content: space-between; /* Espaço entre os botões */
+    margin-top: 20px; /* Espaçamento acima dos botões */
+    gap: 15px; /* Espaçamento entre os botões */
+}
+
+/* Estilo para os botões Enviar e Limpar */
+input[type="submit"],
+input[type="reset"] {
+    flex: 1; /* Faz com que os botões ocupem o espaço disponível igualmente */
+    padding: 12px 20px; /* Espaçamento interno */
+    border: none; /* Remove a borda */
+    border-radius: 5px; /* Cantos arredondados */
+    font-size: 1.1em; /* Tamanho da fonte */
+    cursor: pointer; /* Muda o cursor ao passar por cima */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Transições suaves */
+}
+
+/* Estilo específico para o botão Enviar */
+input[type="submit"] {
+    background-color: #007bff; /* Cor de fundo azul */
+    color: white; /* Cor do texto branco */
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3; /* Cor mais escura ao passar o mouse */
+    transform: translateY(-2px); /* Efeito de elevação sutil */
+}
+
+/* Estilo específico para o botão Limpar */
+input[type="reset"] {
+    background-color: #6c757d; /* Cor de fundo cinza */
+    color: white; /* Cor do texto branco */
+}
+
+input[type="reset"]:hover {
+    background-color: #5a6268; /* Cor mais escura ao passar o mouse */
+    transform: translateY(-2px); /* Efeito de elevação sutil */
+}
+
+/* Estilos responsivos para telas menores */
+@media (max-width: 600px) {
+    form {
+        padding: 20px; /* Reduz o padding em telas menores */
+        margin: 10px; /* Adiciona margem para não colar nas bordas */
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+        font-size: 1em; /* Reduz o tamanho da fonte dos botões */
+        padding: 10px 15px; /* Reduz o padding dos botões */
+    }
+
+    .botoes {
+        flex-direction: column; /* Empilha os botões em telas muito pequenas */
+        gap: 10px; /* Ajusta o espaço entre os botões empilhados */
+    }
+}
